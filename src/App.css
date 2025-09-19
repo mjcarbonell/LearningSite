@@ -1,0 +1,47 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #fff7f2 0%, #ffe8e0 100%);
+  padding: 0 1rem 4rem;
+}
+
+.mode-panel {
+  width: 100%;
+  max-width: 960px;
+  margin: 2.5rem auto 0;
+}
+
+.mode-panel__toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding: 0 0.5rem;
+}
+
+.mode-panel__back {
+  background: none;
+  border: none;
+  color: #f96e6e;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.5rem 0.75rem;
+}
+
+.mode-panel__back:hover {
+  text-decoration: underline;
+}
+
+.mode-panel__title {
+  margin: 0;
+  font-size: 1.5rem;
+  letter-spacing: 0.06em;
+}
+
+@media (max-width: 600px) {
+  .mode-panel__toolbar {
+    justify-content: center;
+  }
+}

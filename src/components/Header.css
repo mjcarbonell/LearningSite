@@ -1,0 +1,17 @@
+.header {
+  text-align: center;
+  margin-top: 20px;
+  font-family: 'Kalam', cursive; /* Placeholder, will need to import font */
+  color: #4CAF50; /* Green from concept art */
+}
+
+.header-title {
+  font-size: 3em;
+  margin: 0;
+  padding: 0;
+  line-height: 0.9em;
+}
+
+.header-title:nth-child(2) {
+  color: #D32F2F; /* Red from concept art */
+}
