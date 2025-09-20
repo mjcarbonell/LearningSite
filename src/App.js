@@ -4,6 +4,7 @@ import Header from './components/Header';
 import FlashcardMode from './components/FlashcardMode';
 import ModeMenu from './components/ModeMenu';
 import QuickSession from './components/QuickSession';
+import JokesMode from './components/JokesMode';
 
 function App() {
   const [mode, setMode] = useState('menu');
@@ -32,6 +33,7 @@ function App() {
         </div>
       )}
       {mode === 'quick-session' && <QuickSession onBack={handleReturnToMenu} />}
+      {mode === 'jokes' && <JokesMode onBack={handleReturnToMenu} />}
     </div>
   );
 }

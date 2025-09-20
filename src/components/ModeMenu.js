@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import './ModeMenu.css';
 
 function ModeMenu({ onSelect }) {
@@ -12,6 +12,9 @@ function ModeMenu({ onSelect }) {
         </button>
         <button className="mode-menu__button" onClick={() => onSelect('quick-session')}>
           Quick Session Mode
+        </button>
+        <button className="mode-menu__button" onClick={() => onSelect('jokes')}>
+          Jokes Mode
         </button>
       </div>
     </div>
